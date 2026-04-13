@@ -1,29 +1,68 @@
-const sessions = [
-  "Introducción a la IA, perderle el miedo y entender su impacto",
-  "Aplicaciones prácticas de la IA en la vida diaria, estudio y trabajo",
-  "Cómo hablar con la IA, prompts básicos para obtener mejores resultados",
-  "Cómo evaluar respuestas, detectar errores y elegir la herramienta adecuada",
-  "Resolver tareas reales con IA, de la experimentación al uso con intención",
-  "Del uso de IA a la era de los agentes, el siguiente paso natural",
+const principles = [
+  {
+    title: "Perder el miedo",
+    text: "La primera barrera no es técnica. Es emocional. Este bootcamp existe para romper esa fricción inicial y convertir la confusión en claridad.",
+  },
+  {
+    title: "Uso práctico",
+    text: "No enseñamos IA como moda ni como espectáculo. La enseñamos como herramienta real para estudiar, trabajar, pensar mejor y avanzar.",
+  },
+  {
+    title: "Preparación real",
+    text: "Fundamentos de IA no es el final del camino. Es la base sobre la que después se puede construir algo más serio como AgentCamp.",
+  },
 ];
 
-const learnings = [
-  "Entender qué es la IA y qué no es",
-  "Usar IA con más confianza en tareas reales",
-  "Escribir mejores prompts sin complicarte",
-  "Evaluar respuestas y elegir mejor herramientas",
-  "Aplicar IA en estudio, trabajo o negocio",
-  "Prepararte para el siguiente nivel hacia AgentCamp",
+const sessions = [
+  {
+    number: "01",
+    title: "Perderle el miedo a la IA",
+    text: "Entender qué es la IA, qué no es y por qué ya importa en la vida real.",
+  },
+  {
+    number: "02",
+    title: "Aplicaciones en vida, estudio y trabajo",
+    text: "Aterrizar usos concretos para distintos perfiles y contextos.",
+  },
+  {
+    number: "03",
+    title: "Cómo hablar con la IA",
+    text: "Aprender prompting básico para obtener resultados más claros y útiles.",
+  },
+  {
+    number: "04",
+    title: "Evaluar respuestas y elegir herramientas",
+    text: "Desarrollar criterio frente a errores, alucinaciones y decisiones de uso.",
+  },
+  {
+    number: "05",
+    title: "Resolver tareas reales con intención",
+    text: "Pasar de experimentar a integrar IA en flujos simples de trabajo y estudio.",
+  },
+  {
+    number: "06",
+    title: "El siguiente paso: la era de los agentes",
+    text: "Entender por qué AgentCamp es la continuación natural para quien quiera construir más allá del uso básico.",
+  },
 ];
 
 const audience = [
-  "Estudiantes",
-  "Profesionistas",
-  "Emprendedores",
-  "Dueños de negocio",
+  "Estudiantes que quieren aprender a usar IA sin sentirse perdidos.",
+  "Profesionistas que buscan trabajar mejor, más rápido y con más claridad.",
+  "Emprendedores que quieren aplicar IA con intención en ideas, procesos y comunicación.",
+  "Dueños de negocio que entienden que la IA importa, pero todavía no saben por dónde empezar.",
 ];
 
-const faqs = [
+const outcomes = [
+  "Entender qué es la IA y qué no es.",
+  "Usar herramientas de IA en tareas reales.",
+  "Escribir mejores prompts sin volverse técnico.",
+  "Evaluar respuestas con más criterio.",
+  "Perder el miedo a experimentar y aprender.",
+  "Visualizar el siguiente paso hacia AgentCamp.",
+];
+
+const faq = [
   {
     q: "¿Tiene costo?",
     a: "No. Fundamentos de IA será un bootcamp gratuito.",
@@ -34,7 +73,7 @@ const faqs = [
   },
   {
     q: "¿Si ya he usado ChatGPT, igual me sirve?",
-    a: "Sí. De hecho, está pensado para personas que ya lo probaron pero quieren usar IA con más criterio y confianza.",
+    a: "Sí. De hecho, está pensado para personas que ya lo probaron pero quieren usar IA con más claridad, estructura y criterio.",
   },
   {
     q: "¿Fundamentos de IA es lo mismo que AgentCamp?",
@@ -45,11 +84,11 @@ const faqs = [
 export default function Home() {
   return (
     <main className="min-h-screen bg-background text-foreground">
-      <section className="border-b border-border bg-[radial-gradient(circle_at_top,_#ffe7c7_0%,_#fff7ea_45%,_#fff7ea_100%)]">
-        <div className="mx-auto flex max-w-7xl flex-col gap-14 px-6 py-16 md:px-10 lg:px-16 lg:py-24">
+      <section className="border-b border-border">
+        <div className="mx-auto max-w-7xl px-6 py-8 md:px-10 lg:px-16">
           <div className="flex items-center justify-between gap-6">
             <div>
-              <p className="font-mono text-xs uppercase tracking-[0.3em] text-brand-dark">
+              <p className="font-mono text-xs uppercase tracking-[0.32em] text-brand-dark">
                 Frutero Club
               </p>
               <p className="mt-2 text-sm text-muted">VibeCoding Bootcamp · Fundamentos de IA</p>
@@ -61,83 +100,59 @@ export default function Home() {
               Regístrate ahora
             </a>
           </div>
-
-          <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
-            <div className="space-y-8">
-              <div className="inline-flex rounded-full border border-brand/25 bg-brand-soft px-4 py-2 text-sm font-medium text-brand-dark">
-                Gratis · Inicio 27 de abril · Cupo limitado a 80 personas
-              </div>
-
-              <div className="space-y-6">
-                <h1 className="max-w-4xl text-5xl leading-none font-semibold tracking-tight md:text-6xl lg:text-7xl">
-                  Pierde el miedo a la IA y aprende a usarla en tu vida real.
-                </h1>
-                <p className="max-w-3xl text-lg leading-8 text-muted md:text-xl">
-                  Un bootcamp gratuito de 2 semanas para estudiantes, profesionistas,
-                  emprendedores y dueños de negocio que quieren entender la inteligencia
-                  artificial, usarla con confianza y prepararse para el siguiente nivel.
-                </p>
-              </div>
-
-              <div className="flex flex-col gap-4 sm:flex-row">
-                <a
-                  href="#registro"
-                  className="inline-flex items-center justify-center rounded-full bg-brand px-6 py-4 text-base font-semibold text-white transition hover:bg-brand-dark"
-                >
-                  Regístrate ahora
-                </a>
-                <a
-                  href="#temario"
-                  className="inline-flex items-center justify-center rounded-full border border-foreground/10 bg-card px-6 py-4 text-base font-semibold text-foreground transition hover:border-brand/40"
-                >
-                  Ver temario
-                </a>
-              </div>
-            </div>
-
-            <div className="rounded-[2rem] border border-border bg-card p-8 shadow-[0_20px_60px_rgba(76,42,17,0.08)]">
-              <div className="space-y-6">
-                <div>
-                  <p className="font-mono text-xs uppercase tracking-[0.3em] text-accent">
-                    Transformación
-                  </p>
-                  <h2 className="mt-3 text-3xl font-semibold leading-tight">
-                    De curioso pero confundido a usuario de IA con criterio y confianza.
-                  </h2>
-                </div>
-                <div className="grid gap-3">
-                  {learnings.slice(0, 4).map((item) => (
-                    <div
-                      key={item}
-                      className="rounded-2xl border border-border bg-background px-4 py-4 text-sm text-foreground"
-                    >
-                      {item}
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
         </div>
       </section>
 
-      <section className="border-b border-border bg-card" id="problema">
-        <div className="mx-auto max-w-7xl px-6 py-16 md:px-10 lg:px-16">
-          <div className="grid gap-10 lg:grid-cols-3">
+      <section className="border-b border-border bg-[linear-gradient(180deg,#fff1dc_0%,#fff7ea_45%,#fff7ea_100%)]">
+        <div className="mx-auto grid max-w-7xl gap-14 px-6 py-16 md:px-10 lg:grid-cols-[1.2fr_0.8fr] lg:px-16 lg:py-24">
+          <div className="space-y-8">
+            <div className="inline-flex rounded-full border border-brand/20 bg-white/70 px-4 py-2 text-sm font-medium text-brand-dark backdrop-blur">
+              Gratis · 27 de abril · Cupo limitado a 80 personas
+            </div>
+
+            <div className="space-y-6">
+              <h1 className="max-w-5xl text-5xl font-semibold leading-none tracking-tight md:text-6xl lg:text-7xl">
+                Pierde el miedo a la IA y aprende a usarla con criterio en tu vida real.
+              </h1>
+              <p className="max-w-3xl text-lg leading-8 text-muted md:text-xl">
+                Un bootcamp gratuito de Frutero para personas que ya escucharon de la inteligencia artificial,
+                pero todavía no la convierten en una herramienta útil para estudiar, trabajar, decidir mejor y avanzar.
+              </p>
+            </div>
+
+            <div className="flex flex-col gap-4 sm:flex-row">
+              <a
+                href="#registro"
+                className="inline-flex items-center justify-center rounded-full bg-brand px-6 py-4 text-base font-semibold text-white transition hover:bg-brand-dark"
+              >
+                Regístrate ahora
+              </a>
+              <a
+                href="#estructura"
+                className="inline-flex items-center justify-center rounded-full border border-foreground/10 bg-card px-6 py-4 text-base font-semibold text-foreground transition hover:border-brand/40"
+              >
+                Ver estructura
+              </a>
+            </div>
+          </div>
+
+          <div className="flex flex-col justify-between rounded-[2.25rem] border border-[#f0dcc0] bg-card p-8 shadow-[0_30px_80px_rgba(77,43,18,0.08)]">
             <div>
-              <p className="font-mono text-xs uppercase tracking-[0.3em] text-brand-dark">El problema</p>
-              <h2 className="mt-4 text-3xl font-semibold leading-tight md:text-4xl">
-                La mayoría ya escuchó de la IA. Pocos realmente saben usarla con confianza.
+              <p className="font-mono text-xs uppercase tracking-[0.32em] text-accent">
+                Transformación prometida
+              </p>
+              <h2 className="mt-4 text-3xl font-semibold leading-tight">
+                De curioso pero confundido a usuario de IA con confianza, criterio y propósito.
               </h2>
             </div>
-            <div className="lg:col-span-2 grid gap-4 md:grid-cols-2">
+            <div className="mt-8 grid gap-3">
               {[
-                "La han probado, pero todavía sienten miedo o confusión.",
-                "No saben qué herramienta elegir ni cómo evaluar respuestas.",
-                "La usan de forma superficial, sin integrarla a tareas reales.",
-                "Quieren avanzar, pero aún no tienen la base para ir al siguiente nivel.",
+                "Entender qué es la IA y qué no es",
+                "Usarla con más claridad en tareas reales",
+                "Evaluar resultados con criterio",
+                "Prepararte para el siguiente nivel",
               ].map((item) => (
-                <div key={item} className="rounded-3xl border border-border bg-background p-6 text-muted">
+                <div key={item} className="rounded-2xl bg-background px-4 py-4 text-sm text-foreground">
                   {item}
                 </div>
               ))}
@@ -146,16 +161,47 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="border-b border-border" id="aprenderas">
+      <section className="border-b border-border bg-card">
         <div className="mx-auto max-w-7xl px-6 py-16 md:px-10 lg:px-16">
-          <div className="max-w-3xl">
-            <p className="font-mono text-xs uppercase tracking-[0.3em] text-brand-dark">Qué aprenderás</p>
-            <h2 className="mt-4 text-3xl font-semibold md:text-4xl">
-              Lo suficiente para dejar de improvisar y empezar a usar IA con intención.
-            </h2>
+          <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+            <div>
+              <p className="font-mono text-xs uppercase tracking-[0.32em] text-brand-dark">La idea central</p>
+              <h2 className="mt-4 text-3xl font-semibold leading-tight md:text-4xl">
+                La IA no es solo una tecnología nueva. Es una herramienta práctica que cualquier persona puede aprender a usar.
+              </h2>
+            </div>
+            <div className="grid gap-4 md:grid-cols-3">
+              {principles.map((item) => (
+                <div key={item.title} className="rounded-3xl border border-border bg-background p-6">
+                  <h3 className="text-xl font-semibold">{item.title}</h3>
+                  <p className="mt-4 text-sm leading-7 text-muted">{item.text}</p>
+                </div>
+              ))}
+            </div>
           </div>
-          <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {learnings.map((item) => (
+        </div>
+      </section>
+
+      <section className="border-b border-border" id="problema">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:px-10 lg:px-16">
+          <div className="max-w-4xl">
+            <p className="font-mono text-xs uppercase tracking-[0.32em] text-brand-dark">El problema</p>
+            <h2 className="mt-4 text-3xl font-semibold leading-tight md:text-4xl">
+              Mucha gente ya probó la IA. Pero todavía no sabe usarla con intención.
+            </h2>
+            <p className="mt-6 max-w-3xl text-lg leading-8 text-muted">
+              La mayoría llega con una mezcla rara de curiosidad, hype, duda y miedo. Han visto herramientas,
+              quizás ya usaron ChatGPT, pero todavía no saben cómo integrarlo a su realidad, cómo evaluar resultados
+              o cómo dejar de sentirse atrasados frente a una tecnología que avanza rápido.
+            </p>
+          </div>
+          <div className="mt-10 grid gap-4 md:grid-cols-2">
+            {[
+              "Han probado IA, pero todavía sienten miedo o confusión.",
+              "No saben qué herramienta elegir ni qué esperar de cada una.",
+              "La usan de forma superficial, sin llevarla a tareas reales.",
+              "Quieren avanzar, pero aún no tienen una base sólida para algo más serio.",
+            ].map((item) => (
               <div key={item} className="rounded-3xl border border-border bg-card p-6 text-muted">
                 {item}
               </div>
@@ -166,47 +212,20 @@ export default function Home() {
 
       <section className="border-b border-border bg-card" id="para-quien">
         <div className="mx-auto max-w-7xl px-6 py-16 md:px-10 lg:px-16">
-          <div className="max-w-3xl">
-            <p className="font-mono text-xs uppercase tracking-[0.3em] text-brand-dark">Para quién es</p>
-            <h2 className="mt-4 text-3xl font-semibold md:text-4xl">
-              Para personas con curiosidad real que quieren empezar bien.
-            </h2>
-            <p className="mt-4 text-lg leading-8 text-muted">
-              Diseñado para quienes ya tuvieron algún contacto con herramientas como ChatGPT,
-              pero todavía no las aprovechan con claridad, estructura y criterio.
-            </p>
-          </div>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {audience.map((item) => (
-              <div key={item} className="rounded-3xl border border-border bg-background p-6 text-center text-lg font-semibold">
-                {item}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="border-b border-border" id="incluye">
-        <div className="mx-auto max-w-7xl px-6 py-16 md:px-10 lg:px-16">
-          <div className="grid gap-8 lg:grid-cols-2">
+          <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
             <div>
-              <p className="font-mono text-xs uppercase tracking-[0.3em] text-brand-dark">Qué incluye</p>
-              <h2 className="mt-4 text-3xl font-semibold md:text-4xl">
-                Una experiencia simple, útil y accionable.
+              <p className="font-mono text-xs uppercase tracking-[0.32em] text-brand-dark">Para quién es</p>
+              <h2 className="mt-4 text-3xl font-semibold leading-tight md:text-4xl">
+                Para personas con curiosidad real que quieren empezar bien.
               </h2>
+              <p className="mt-6 text-lg leading-8 text-muted">
+                Diseñado para personas con conocimientos digitales básicos o intermedios que quieren dejar de improvisar
+                y empezar a usar la IA con más claridad, estructura y confianza.
+              </p>
             </div>
-            <div className="grid gap-4 sm:grid-cols-2">
-              {[
-                "2 semanas de bootcamp",
-                "6 sesiones en vivo",
-                "Lunes, miércoles y viernes",
-                "Duración máxima de 1 hora 30 minutos",
-                "Clase + taller en tiempo real",
-                "Grabaciones y comunidad",
-                "Tareas ligeras en algunas sesiones",
-                "Certificado y constancia",
-              ].map((item) => (
-                <div key={item} className="rounded-3xl border border-border bg-card p-5 text-muted">
+            <div className="grid gap-4">
+              {audience.map((item) => (
+                <div key={item} className="rounded-3xl border border-border bg-background p-6 text-base leading-7 text-foreground">
                   {item}
                 </div>
               ))}
@@ -215,58 +234,69 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="border-b border-border bg-card" id="temario">
+      <section className="border-b border-border" id="estructura">
         <div className="mx-auto max-w-7xl px-6 py-16 md:px-10 lg:px-16">
-          <div className="max-w-3xl">
-            <p className="font-mono text-xs uppercase tracking-[0.3em] text-brand-dark">Temario resumido</p>
-            <h2 className="mt-4 text-3xl font-semibold md:text-4xl">
-              Seis sesiones para pasar del miedo al uso práctico.
+          <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
+            <div>
+              <p className="font-mono text-xs uppercase tracking-[0.32em] text-brand-dark">Qué incluye</p>
+              <h2 className="mt-4 text-3xl font-semibold leading-tight md:text-4xl">
+                Una experiencia clara, útil y bien aterrizada.
+              </h2>
+              <div className="mt-8 space-y-4 text-muted">
+                <p>2 semanas de bootcamp</p>
+                <p>6 sesiones en vivo</p>
+                <p>Lunes, miércoles y viernes</p>
+                <p>Duración máxima de 1 hora 30 minutos</p>
+                <p>Grabaciones, comunidad, tareas ligeras y certificado</p>
+              </div>
+            </div>
+            <div className="grid gap-4">
+              {sessions.map((item) => (
+                <div key={item.number} className="rounded-3xl border border-border bg-card p-6 md:p-7">
+                  <div className="flex flex-col gap-4 md:flex-row md:items-start md:gap-6">
+                    <div className="font-mono text-sm uppercase tracking-[0.25em] text-brand-dark">
+                      {item.number}
+                    </div>
+                    <div>
+                      <h3 className="text-2xl font-semibold leading-tight">{item.title}</h3>
+                      <p className="mt-3 max-w-2xl leading-7 text-muted">{item.text}</p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="border-b border-border bg-card" id="resultado">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:px-10 lg:px-16">
+          <div className="max-w-4xl">
+            <p className="font-mono text-xs uppercase tracking-[0.32em] text-brand-dark">Resultado al terminar</p>
+            <h2 className="mt-4 text-3xl font-semibold leading-tight md:text-4xl">
+              Al terminar, la IA deja de sentirse lejana. Empieza a sentirse útil.
             </h2>
           </div>
-          <div className="mt-10 grid gap-4">
-            {sessions.map((session, index) => (
-              <div
-                key={session}
-                className="flex flex-col gap-3 rounded-3xl border border-border bg-background p-6 md:flex-row md:items-center md:justify-between"
-              >
-                <div className="flex items-start gap-4">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-full bg-brand text-sm font-bold text-white">
-                    {index + 1}
-                  </div>
-                  <p className="max-w-3xl text-lg font-medium leading-7">{session}</p>
-                </div>
+          <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {outcomes.map((item) => (
+              <div key={item} className="rounded-3xl border border-border bg-background p-6 text-muted">
+                {item}
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="border-b border-border" id="resultado">
+      <section className="border-b border-border bg-[linear-gradient(180deg,#fff1dc_0%,#ffe8c6_100%)]" id="agentcamp">
         <div className="mx-auto max-w-7xl px-6 py-16 md:px-10 lg:px-16">
           <div className="max-w-4xl">
-            <p className="font-mono text-xs uppercase tracking-[0.3em] text-brand-dark">Resultado al terminar</p>
-            <h2 className="mt-4 text-3xl font-semibold md:text-4xl">
-              Al terminar, ya no verás la IA como algo lejano. La verás como una herramienta útil.
-            </h2>
-            <p className="mt-4 max-w-3xl text-lg leading-8 text-muted">
-              La meta es que salgas de este bootcamp sabiendo qué es la IA, cómo usarla mejor,
-              cómo evaluar resultados y cómo integrarla a tareas reales en tu vida diaria,
-              trabajo o negocio.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="border-b border-border bg-brand-soft" id="agentcamp">
-        <div className="mx-auto max-w-7xl px-6 py-16 md:px-10 lg:px-16">
-          <div className="max-w-4xl">
-            <p className="font-mono text-xs uppercase tracking-[0.3em] text-brand-dark">Puente hacia AgentCamp</p>
-            <h2 className="mt-4 text-3xl font-semibold md:text-4xl">
+            <p className="font-mono text-xs uppercase tracking-[0.32em] text-brand-dark">Continuidad natural</p>
+            <h2 className="mt-4 text-4xl font-semibold leading-tight md:text-5xl">
               Hoy aprendes a usar IA. Mañana puedes aprender a construir con ella.
             </h2>
-            <p className="mt-4 text-lg leading-8 text-[#6b4b36]">
-              Fundamentos de IA construye la base. AgentCamp es el siguiente paso para quienes quieran ir más allá,
-              desarrollar sistemas más potentes y entrar a una etapa de construcción e implementación.
+            <p className="mt-6 max-w-3xl text-lg leading-8 text-[#6c4d37]">
+              Fundamentos de IA no compite con AgentCamp. Lo prepara. Aquí construimos alfabetización,
+              criterio y confianza. AgentCamp toma esa base y la lleva hacia construcción, implementación y despliegue.
             </p>
           </div>
         </div>
@@ -275,16 +305,16 @@ export default function Home() {
       <section className="border-b border-border bg-card" id="faq">
         <div className="mx-auto max-w-7xl px-6 py-16 md:px-10 lg:px-16">
           <div className="max-w-3xl">
-            <p className="font-mono text-xs uppercase tracking-[0.3em] text-brand-dark">FAQ</p>
-            <h2 className="mt-4 text-3xl font-semibold md:text-4xl">
-              Preguntas frecuentes
+            <p className="font-mono text-xs uppercase tracking-[0.32em] text-brand-dark">Preguntas frecuentes</p>
+            <h2 className="mt-4 text-3xl font-semibold leading-tight md:text-4xl">
+              Lo que necesitas saber antes de entrar.
             </h2>
           </div>
           <div className="mt-10 grid gap-4">
-            {faqs.map((item) => (
-              <div key={item.q} className="rounded-3xl border border-border bg-background p-6">
-                <h3 className="text-lg font-semibold">{item.q}</h3>
-                <p className="mt-3 leading-7 text-muted">{item.a}</p>
+            {faq.map((item) => (
+              <div key={item.q} className="rounded-3xl border border-border bg-background p-6 md:p-7">
+                <h3 className="text-xl font-semibold">{item.q}</h3>
+                <p className="mt-3 max-w-3xl leading-7 text-muted">{item.a}</p>
               </div>
             ))}
           </div>
@@ -293,13 +323,14 @@ export default function Home() {
 
       <section id="registro">
         <div className="mx-auto max-w-7xl px-6 py-16 md:px-10 lg:px-16 lg:py-24">
-          <div className="rounded-[2rem] bg-foreground px-8 py-10 text-background md:px-12 md:py-14">
-            <p className="font-mono text-xs uppercase tracking-[0.3em] text-brand-soft">CTA final</p>
-            <h2 className="mt-4 max-w-3xl text-3xl font-semibold md:text-4xl">
-              Regístrate y da tu primer paso real para entender y usar la IA con confianza.
+          <div className="rounded-[2.5rem] bg-foreground px-8 py-10 text-background md:px-12 md:py-14 lg:px-14">
+            <p className="font-mono text-xs uppercase tracking-[0.32em] text-brand-soft">Registro</p>
+            <h2 className="mt-4 max-w-4xl text-3xl font-semibold leading-tight md:text-4xl lg:text-5xl">
+              Regístrate y da tu primer paso serio para entender y usar la IA con confianza.
             </h2>
-            <p className="mt-4 max-w-2xl text-base leading-8 text-white/75 md:text-lg">
-              Inicio el 27 de abril. Cupo limitado a 80 personas. Si quieres perderle el miedo a la IA y empezar a usarla de forma práctica, este es tu momento.
+            <p className="mt-6 max-w-3xl text-base leading-8 text-white/75 md:text-lg">
+              Inicio el 27 de abril. Cupo limitado a 80 personas. Si quieres perderle el miedo a la IA,
+              usarla con más intención y prepararte para el siguiente nivel, este bootcamp es tu punto de partida.
             </p>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <a
@@ -309,12 +340,12 @@ export default function Home() {
                 Regístrate ahora
               </a>
               <a
-                href="https://www.frutero.club/"
+                href="https://github.com/fruteroclub/fundamentos-ia/tree/main/doc"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-4 text-base font-semibold text-white transition hover:bg-white/5"
               >
-                Conocer Frutero Club
+                Ver documentación
               </a>
             </div>
           </div>
