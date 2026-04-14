@@ -73,41 +73,37 @@ export default function Home() {
   return (
     <main className="page">
       <header className="sticky top-0 z-50 w-full border-b border-white/10 bg-[#17120d]/92 text-white backdrop-blur-xl">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 md:px-6 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:gap-4 lg:px-8 xl:px-10">
-          <div className="hidden lg:block" />
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 md:px-6 lg:px-8 xl:px-10">
+          <div className="hidden w-[180px] lg:block" />
 
-          <div className="flex min-w-0 flex-1 items-center gap-3 lg:flex-none lg:justify-center">
+          <div className="flex min-w-0 flex-1 flex-col items-center justify-center">
             <img
               src="https://res.cloudinary.com/ddejtxqjq/image/upload/v1776135940/frutero_logo_dym3md.png"
-              alt="Frutero Club"
-              className="h-9 w-9 shrink-0 rounded-md object-contain"
+              alt="Frutero"
+              className="h-12 w-auto object-contain md:h-14"
             />
-            <div className="min-w-0">
-              <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-[#f7b562] md:text-[11px]">
-                Frutero Club
-              </p>
-              <p className="mt-1 truncate text-xs text-white/80 md:text-sm">
-                VibeCoding Bootcamp · Fundamentos de IA
-              </p>
-            </div>
+
+            <nav className="mt-3 hidden items-center justify-center gap-6 xl:flex">
+              <a href="#problema" className="text-sm font-medium text-white/75 transition hover:text-white">
+                Problema
+              </a>
+              <a href="#temario" className="text-sm font-medium text-white/75 transition hover:text-white">
+                Temario
+              </a>
+              <a href="#resultado" className="text-sm font-medium text-white/75 transition hover:text-white">
+                Resultado
+              </a>
+              <a href="#faq" className="text-sm font-medium text-white/75 transition hover:text-white">
+                FAQ
+              </a>
+            </nav>
+
+            <p className="mt-2 text-center text-[11px] text-white/72 md:text-xs">
+              VibeCoding Bootcamp · Fundamentos de IA
+            </p>
           </div>
 
-          <nav className="hidden items-center justify-center gap-6 xl:flex">
-            <a href="#problema" className="text-sm font-medium text-white/75 transition hover:text-white">
-              Problema
-            </a>
-            <a href="#temario" className="text-sm font-medium text-white/75 transition hover:text-white">
-              Temario
-            </a>
-            <a href="#resultado" className="text-sm font-medium text-white/75 transition hover:text-white">
-              Resultado
-            </a>
-            <a href="#faq" className="text-sm font-medium text-white/75 transition hover:text-white">
-              FAQ
-            </a>
-          </nav>
-
-          <div className="flex justify-end">
+          <div className="flex w-auto justify-end lg:w-[180px]">
             <a
               href="#registro"
               className="inline-flex shrink-0 items-center justify-center rounded-full bg-white px-4 py-2.5 text-sm font-semibold text-[#17120d] transition hover:bg-white/90 md:px-5 md:py-3"
