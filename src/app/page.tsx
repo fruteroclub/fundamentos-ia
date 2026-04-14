@@ -1,3 +1,5 @@
+import Image from 'next/image'
+
 const sessions = [
   {
     number: '01',
@@ -72,34 +74,47 @@ function SectionHeader({ eyebrow, title, text }: { eyebrow: string; title: strin
 export default function Home() {
   return (
     <main className="page">
-      <header className="sticky top-0 z-50 w-full border-b border-border/80 bg-background/90 backdrop-blur-xl">
-        <div className="page-content py-4">
-          <div className="flex items-center justify-between gap-6">
+      <header className="sticky top-0 z-50 w-full border-b border-white/10 bg-[#17120d]/92 text-white backdrop-blur-xl">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 md:px-6 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:gap-6 lg:px-10">
+          <div className="hidden lg:block" />
+
+          <div className="flex min-w-0 items-center gap-3 lg:justify-center">
+            <Image
+              src="https://res.cloudinary.com/ddejtxqjq/image/upload/v1776135940/frutero_logo_dym3md.png"
+              alt="Frutero Club"
+              width={38}
+              height={38}
+              className="h-9 w-9 rounded-md object-contain"
+            />
             <div className="min-w-0">
-              <p className="eyebrow">Frutero Club</p>
-              <p className="mt-2 truncate text-sm text-muted-foreground md:text-sm">
+              <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-[#f7b562] md:text-[11px]">
+                Frutero Club
+              </p>
+              <p className="mt-1 truncate text-xs text-white/80 md:text-sm">
                 VibeCoding Bootcamp · Fundamentos de IA
               </p>
             </div>
+          </div>
 
-            <nav className="hidden items-center gap-8 lg:flex">
-              <a href="#problema" className="text-sm font-medium text-foreground/80 transition hover:text-foreground">
-                Problema
-              </a>
-              <a href="#temario" className="text-sm font-medium text-foreground/80 transition hover:text-foreground">
-                Temario
-              </a>
-              <a href="#resultado" className="text-sm font-medium text-foreground/80 transition hover:text-foreground">
-                Resultado
-              </a>
-              <a href="#faq" className="text-sm font-medium text-foreground/80 transition hover:text-foreground">
-                FAQ
-              </a>
-            </nav>
+          <nav className="hidden items-center justify-center gap-7 lg:flex">
+            <a href="#problema" className="text-sm font-medium text-white/75 transition hover:text-white">
+              Problema
+            </a>
+            <a href="#temario" className="text-sm font-medium text-white/75 transition hover:text-white">
+              Temario
+            </a>
+            <a href="#resultado" className="text-sm font-medium text-white/75 transition hover:text-white">
+              Resultado
+            </a>
+            <a href="#faq" className="text-sm font-medium text-white/75 transition hover:text-white">
+              FAQ
+            </a>
+          </nav>
 
+          <div className="flex justify-end">
             <a
               href="#registro"
-              className="inline-flex shrink-0 items-center justify-center rounded-full bg-foreground px-5 py-3 text-sm font-semibold text-background transition hover:opacity-90"
+              className="inline-flex shrink-0 items-center justify-center rounded-full bg-white px-4 py-2.5 text-sm font-semibold text-[#17120d] transition hover:bg-white/90 md:px-5 md:py-3"
             >
               Regístrate ahora
             </a>
@@ -192,7 +207,7 @@ export default function Home() {
             </div>
             <div className="grid gap-4">
               {sessions.map((item) => (
-                <div key={item.number} className="rounded-[1.75rem] border border-border bg-card px-6 py-6 md:px-7 md:py-7">
+                <div key={item.number} className="rounded-[1.75rem] border border-border bg-card px-6 py-6 transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_rgba(67,43,19,0.08)] md:px-7 md:py-7">
                   <div className="grid gap-4 md:grid-cols-[64px_1fr] md:items-start md:gap-6">
                     <div className="font-mono text-sm uppercase tracking-[0.28em] text-primary">{item.number}</div>
                     <div>
@@ -217,7 +232,7 @@ export default function Home() {
 
           <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {outcomes.map((item) => (
-              <div key={item} className="rounded-[1.75rem] border border-border bg-background p-6 text-muted-foreground">
+              <div key={item} className="rounded-[1.75rem] border border-border bg-background p-6 text-muted-foreground transition hover:border-primary/25">
                 {item}
               </div>
             ))}
