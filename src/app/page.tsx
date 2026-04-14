@@ -1,5 +1,3 @@
-import Image from 'next/image'
-
 const sessions = [
   {
     number: '01',
@@ -75,16 +73,14 @@ export default function Home() {
   return (
     <main className="page">
       <header className="sticky top-0 z-50 w-full border-b border-white/10 bg-[#17120d]/92 text-white backdrop-blur-xl">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 md:px-6 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:gap-6 lg:px-10">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 md:px-6 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:gap-4 lg:px-8 xl:px-10">
           <div className="hidden lg:block" />
 
-          <div className="flex min-w-0 items-center gap-3 lg:justify-center">
-            <Image
+          <div className="flex min-w-0 flex-1 items-center gap-3 lg:flex-none lg:justify-center">
+            <img
               src="https://res.cloudinary.com/ddejtxqjq/image/upload/v1776135940/frutero_logo_dym3md.png"
               alt="Frutero Club"
-              width={38}
-              height={38}
-              className="h-9 w-9 rounded-md object-contain"
+              className="h-9 w-9 shrink-0 rounded-md object-contain"
             />
             <div className="min-w-0">
               <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-[#f7b562] md:text-[11px]">
@@ -96,7 +92,7 @@ export default function Home() {
             </div>
           </div>
 
-          <nav className="hidden items-center justify-center gap-7 lg:flex">
+          <nav className="hidden items-center justify-center gap-6 xl:flex">
             <a href="#problema" className="text-sm font-medium text-white/75 transition hover:text-white">
               Problema
             </a>
